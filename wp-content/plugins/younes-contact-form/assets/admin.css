@@ -1,0 +1,13 @@
+.button {
+    cursor: pointer;
+}
+
+.button.button-small {
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+.button-primary.button {
+    margin-right: 5px;
+}
+
